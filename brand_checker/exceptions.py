@@ -1,1 +1,8 @@
-﻿
+﻿class ModelLoadError(Exception):
+    ...
+
+class InferenceError(Exception):
+    ...
+    
+class ImageLoadError(Exception):
+    ...
